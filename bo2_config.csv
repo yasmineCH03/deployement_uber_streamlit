@@ -1,0 +1,6 @@
+parameter,value
+n_features_selected,15.0
+n_pca_components,9.0
+variance_explained,0.9612556664923723
+n_clusters,15.0
+model_r2,0.9960278359190599
